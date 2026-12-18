@@ -31,7 +31,7 @@ export default function Index() {
                 <Text style={styles.titulo}>Nervión<Text style={styles.tituloAcento}> Tech</Text></Text>
               </View>
               <View style={styles.carrito} accessibilityLabel={`Carrito: ${unidadesCarrito} productos`}>
-                <MaterialCommunityIcons name="cart-outline" size={23} color="#172320" />
+                <MaterialCommunityIcons name="cart-outline" size={23} color="#007AFF" />
                 <Text style={styles.contador}>{unidadesCarrito}</Text>
               </View>
             </View>
@@ -40,7 +40,7 @@ export default function Index() {
                 <Text style={styles.introTitulo}>Lo último, bien elegido.</Text>
                 <Text style={styles.introSubtitulo}>Tecnología para cada día.</Text>
               </View>
-              <View style={styles.puntoVerde} />
+              <View style={styles.puntoAzul} />
             </View>
             <View style={styles.seccionCabecera}>
               <Text style={styles.seccionTitulo}>Selección de la semana</Text>
@@ -65,11 +65,11 @@ export default function Index() {
 const styles = StyleSheet.create({
   safeArea: {
     flex: 1,
-    backgroundColor: '#F6F8F7',
+    backgroundColor: '#F2F2F7',
   },
   lista: {
     paddingHorizontal: 18,
-    paddingBottom: 22,
+    paddingBottom: 100,
   },
   cabecera: {
     minHeight: 86,
@@ -80,9 +80,9 @@ const styles = StyleSheet.create({
     paddingBottom: 16,
   },
   marca: { gap: 3 },
-  eyebrow: { color: '#66736E', fontSize: 10, fontWeight: '800', letterSpacing: 1.1 },
-  titulo: { color: '#172320', fontSize: 27, fontWeight: '900' },
-  tituloAcento: { color: '#146C5A' },
+  eyebrow: { color: '#8E8E93', fontSize: 10, fontWeight: '800', letterSpacing: 1.1 },
+  titulo: { color: '#1C1C1E', fontSize: 27, fontWeight: '800' },
+  tituloAcento: { color: '#007AFF' },
   carrito: {
     minWidth: 54,
     height: 46,
@@ -91,12 +91,12 @@ const styles = StyleSheet.create({
     justifyContent: 'center',
     gap: 6,
     paddingHorizontal: 10,
-    borderRadius: 13,
+    borderRadius: 999,
     backgroundColor: '#FFFFFF',
     borderWidth: 1,
-    borderColor: '#E4EAE8',
+    borderColor: '#E5E5EA',
   },
-  contador: { color: '#172320', fontSize: 15, fontWeight: '800' },
+  contador: { color: '#1C1C1E', fontSize: 15, fontWeight: '700' },
   intro: {
     minHeight: 128,
     flexDirection: 'row',
@@ -104,24 +104,24 @@ const styles = StyleSheet.create({
     justifyContent: 'space-between',
     marginBottom: 24,
     paddingHorizontal: 20,
-    borderRadius: 16,
-    backgroundColor: '#DDEBE7',
+    borderRadius: 30,
+    backgroundColor: '#E5F1FF',
   },
   introTexto: { flex: 1, gap: 6 },
-  introTitulo: { maxWidth: 235, color: '#172320', fontSize: 23, fontWeight: '800', lineHeight: 28 },
-  introSubtitulo: { color: '#52625C', fontSize: 14 },
-  puntoVerde: {
+  introTitulo: { maxWidth: 235, color: '#1C1C1E', fontSize: 23, fontWeight: '700', lineHeight: 28 },
+  introSubtitulo: { color: '#636366', fontSize: 14 },
+  puntoAzul: {
     width: 40,
     height: 40,
     marginLeft: 10,
     borderRadius: 20,
     borderWidth: 10,
-    borderColor: '#9CC6B9',
-    backgroundColor: '#146C5A',
+    borderColor: '#A8D1FF',
+    backgroundColor: '#007AFF',
   },
   seccionCabecera: { flexDirection: 'row', alignItems: 'baseline', justifyContent: 'space-between', marginBottom: 13 },
-  seccionTitulo: { color: '#172320', fontSize: 18, fontWeight: '800' },
-  seccionCuenta: { color: '#75817C', fontSize: 12, fontWeight: '600' },
+  seccionTitulo: { color: '#1C1C1E', fontSize: 18, fontWeight: '700' },
+  seccionCuenta: { color: '#8E8E93', fontSize: 12, fontWeight: '600' },
   fila: { gap: 12 },
   separador: { height: 12 },
 });

@@ -5,14 +5,16 @@ export default function DrawerLayout() {
   return (
     <Drawer
       screenOptions={{
-        headerStyle: { backgroundColor: '#F6F8F7' },
-        headerTintColor: '#172320',
-        headerTitleStyle: { fontWeight: '800' },
-        drawerActiveTintColor: '#146C5A',
-        drawerInactiveTintColor: '#596561',
-        drawerActiveBackgroundColor: '#E5F1ED',
+        headerStyle: { backgroundColor: '#F2F2F7' },
+        headerTintColor: '#1C1C1E',
+        headerTitleStyle: { fontWeight: '700' },
+        headerShadowVisible: false,
+        drawerStyle: { backgroundColor: '#F2F2F7' },
+        drawerActiveTintColor: '#007AFF',
+        drawerInactiveTintColor: '#636366',
+        drawerActiveBackgroundColor: '#E5F1FF',
         drawerLabelStyle: { fontSize: 15, fontWeight: '600' },
-        drawerItemStyle: { borderRadius: 10 },
+        drawerItemStyle: { marginHorizontal: 10, borderRadius: 999 },
       }}
     >
       <Drawer.Screen

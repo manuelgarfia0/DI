@@ -9,10 +9,10 @@ export default function Settings() {
 	const [notificaciones, setNotificaciones] = useState(false);
 	const [modoOscuro, setModoOscuro] = useState(false);
 	const [acercaDe, setAcercaDe] = useState(false);
-	const fondo = modoOscuro ? '#172320' : '#F6F8F7';
-	const superficie = modoOscuro ? '#24312D' : '#FFFFFF';
-	const texto = modoOscuro ? '#F5F8F6' : '#172320';
-	const secundario = modoOscuro ? '#B7C3BE' : '#697671';
+	const fondo = modoOscuro ? '#000000' : '#F2F2F7';
+	const superficie = modoOscuro ? '#1C1C1E' : '#FFFFFF';
+	const texto = modoOscuro ? '#F5F5F7' : '#1C1C1E';
+	const secundario = modoOscuro ? '#AEAEB2' : '#636366';
 
 	const opciones = [
 		{ etiqueta: 'Notificaciones', descripcion: 'Novedades y ofertas de la tienda', valor: notificaciones, cambiar: setNotificaciones, icono: 'bell-outline' as const },
@@ -25,12 +25,12 @@ export default function Settings() {
 			<ScrollView contentContainerStyle={styles.contenido}>
 				<Text style={[styles.eyebrow, { color: secundario }]}>PREFERENCIAS</Text>
 				<Text style={[styles.titulo, { color: texto }]}>Configuración</Text>
-				<View style={[styles.lista, { backgroundColor: superficie, borderColor: modoOscuro ? '#34423D' : '#E4EAE8' }]}>
+				<View style={[styles.lista, { backgroundColor: superficie, borderColor: modoOscuro ? '#38383A' : '#E5E5EA' }]}>
 					{opciones.map((opcion, indice) => (
 						<View key={opcion.etiqueta}>
 							<View style={styles.fila}>
 								<View style={styles.icono}>
-									<MaterialCommunityIcons name={opcion.icono} size={21} color="#146C5A" />
+									<MaterialCommunityIcons name={opcion.icono} size={21} color="#007AFF" />
 								</View>
 								<View style={styles.etiquetas}>
 									<Text style={[styles.nombre, { color: texto }]}>{opcion.etiqueta}</Text>
@@ -39,12 +39,12 @@ export default function Settings() {
 								<Switch
 									value={opcion.valor}
 									onValueChange={opcion.cambiar}
-									trackColor={{ false: '#C9D2CE', true: '#78B6A3' }}
-									thumbColor={opcion.valor ? '#146C5A' : '#F7F9F8'}
+									trackColor={{ false: '#C7C7CC', true: '#007AFF' }}
+									thumbColor="#FFFFFF"
 									accessibilityLabel={opcion.etiqueta}
 								/>
 							</View>
-							{indice < opciones.length - 1 && <View style={[styles.divisor, { backgroundColor: modoOscuro ? '#34423D' : '#E9EEEC' }]} />}
+							{indice < opciones.length - 1 && <View style={[styles.divisor, { backgroundColor: modoOscuro ? '#38383A' : '#E5E5EA' }]} />}
 						</View>
 					))}
 				</View>
@@ -63,13 +63,13 @@ const styles = StyleSheet.create({
 	safeArea: { flex: 1 },
 	contenido: { padding: 22 },
 	eyebrow: { marginTop: 20, fontSize: 11, fontWeight: '800', letterSpacing: 1.2 },
-	titulo: { marginTop: 5, marginBottom: 24, fontSize: 30, fontWeight: '900' },
-	lista: { paddingHorizontal: 16, borderWidth: 1, borderRadius: 14 },
+	titulo: { marginTop: 5, marginBottom: 24, fontSize: 30, fontWeight: '800' },
+	lista: { paddingHorizontal: 16, borderWidth: 1, borderRadius: 28 },
 	fila: { minHeight: 78, flexDirection: 'row', alignItems: 'center', gap: 12 },
-	icono: { width: 38, height: 38, alignItems: 'center', justifyContent: 'center', borderRadius: 11, backgroundColor: '#E5F1ED' },
+	icono: { width: 38, height: 38, alignItems: 'center', justifyContent: 'center', borderRadius: 999, backgroundColor: '#E5F1FF' },
 	etiquetas: { flex: 1 },
 	nombre: { fontSize: 15, fontWeight: '700' },
 	descripcion: { marginTop: 4, fontSize: 12 },
-	divisor: { height: 1 },
+	divisor: { height: 1, marginLeft: 50 },
 	boton: { marginTop: 24 },
 });

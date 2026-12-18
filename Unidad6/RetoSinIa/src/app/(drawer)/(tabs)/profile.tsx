@@ -18,7 +18,7 @@ export default function Profile() {
 					<Text style={styles.correo}>alex.moreno@example.com</Text>
 					<View style={styles.divisor} />
 					<View style={styles.bienvenidaIcono}>
-						<MaterialCommunityIcons name="hand-wave-outline" size={23} color="#146C5A" />
+						<MaterialCommunityIcons name="hand-wave-outline" size={23} color="#007AFF" />
 					</View>
 					<Text style={styles.bienvenida}>Bienvenido a tu perfil</Text>
 					<Text style={styles.descripcion}>Aquí encontrarás tus datos y preferencias de compra.</Text>
@@ -29,33 +29,38 @@ export default function Profile() {
 }
 
 const styles = StyleSheet.create({
-	safeArea: { flex: 1, backgroundColor: '#F6F8F7' },
+	safeArea: { flex: 1, backgroundColor: '#F2F2F7' },
 	contenido: { flex: 1, padding: 22 },
-	eyebrow: { marginTop: 20, color: '#66736E', fontSize: 11, fontWeight: '800', letterSpacing: 1.2 },
-	titulo: { marginTop: 5, marginBottom: 28, color: '#172320', fontSize: 30, fontWeight: '900' },
+	eyebrow: { marginTop: 20, color: '#8E8E93', fontSize: 11, fontWeight: '800', letterSpacing: 1.2 },
+	titulo: { marginTop: 5, marginBottom: 28, color: '#1C1C1E', fontSize: 30, fontWeight: '800' },
 	perfil: {
 		alignItems: 'center',
 		paddingHorizontal: 22,
 		paddingTop: 30,
 		paddingBottom: 28,
-		borderRadius: 16,
+		borderRadius: 30,
 		backgroundColor: '#FFFFFF',
 		borderWidth: 1,
-		borderColor: '#E4EAE8',
+		borderColor: '#E5E5EA',
+		shadowColor: '#1C1C1E',
+		shadowOffset: { width: 0, height: 6 },
+		shadowOpacity: 0.07,
+		shadowRadius: 16,
+		elevation: 3,
 	},
-	avatar: { width: 104, height: 104, marginBottom: 16, borderRadius: 52, backgroundColor: '#DDEBE7' },
-	nombre: { color: '#172320', fontSize: 22, fontWeight: '800' },
-	correo: { marginTop: 5, color: '#697671', fontSize: 14 },
-	divisor: { width: '100%', height: 1, marginVertical: 24, backgroundColor: '#E6ECEA' },
+	avatar: { width: 104, height: 104, marginBottom: 16, borderRadius: 52, backgroundColor: '#E5F1FF' },
+	nombre: { color: '#1C1C1E', fontSize: 22, fontWeight: '700' },
+	correo: { marginTop: 5, color: '#636366', fontSize: 14 },
+	divisor: { width: '100%', height: 1, marginVertical: 24, backgroundColor: '#E5E5EA' },
 	bienvenidaIcono: {
 		width: 48,
 		height: 48,
 		alignItems: 'center',
 		justifyContent: 'center',
 		marginBottom: 12,
-		borderRadius: 24,
-		backgroundColor: '#E5F1ED',
+		borderRadius: 999,
+		backgroundColor: '#E5F1FF',
 	},
-	bienvenida: { color: '#172320', fontSize: 18, fontWeight: '800', textAlign: 'center' },
-	descripcion: { maxWidth: 260, marginTop: 8, color: '#697671', fontSize: 14, lineHeight: 21, textAlign: 'center' },
+	bienvenida: { color: '#1C1C1E', fontSize: 18, fontWeight: '700', textAlign: 'center' },
+	descripcion: { maxWidth: 260, marginTop: 8, color: '#636366', fontSize: 14, lineHeight: 21, textAlign: 'center' },
 });

@@ -6,10 +6,26 @@ export default function TabsLayout() {
     <Tabs
       screenOptions={{
         headerShown: false,
-        tabBarActiveTintColor: '#146C5A',
-        tabBarInactiveTintColor: '#77817D',
+        tabBarActiveTintColor: '#007AFF',
+        tabBarInactiveTintColor: '#8E8E93',
         tabBarLabelStyle: { fontSize: 12, fontWeight: '600' },
-        tabBarStyle: { height: 62, paddingTop: 7, paddingBottom: 7, borderTopColor: '#E4EAE8' },
+        tabBarStyle: {
+          height: 68,
+          marginHorizontal: 12,
+          marginBottom: 8,
+          paddingTop: 8,
+          paddingBottom: 8,
+          borderWidth: 1,
+          borderTopWidth: 1,
+          borderColor: '#E5E5EA',
+          borderRadius: 28,
+          backgroundColor: '#FFFFFF',
+          shadowColor: '#1C1C1E',
+          shadowOffset: { width: 0, height: 4 },
+          shadowOpacity: 0.08,
+          shadowRadius: 14,
+          elevation: 5,
+        },
       }}
     >
       <Tabs.Screen
